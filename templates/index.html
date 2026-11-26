@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ular Tangga Islami — Petualangan Kuis PAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <!-- Top HUD Bar -->
+  <header class="top-bar">
+    <div class="top-left">
+      <div class="brand-pill">
+        <span class="brand-title">🕌 Ular Tangga Islami — Petualangan Kuis PAI</span>
+        <span class="brand-sub">· PAI Kelas XI Semester 1</span>
+      </div>
+    </div>
+    <div class="top-right">
+      <button id="btn-guide" class="hud-btn btn-light">ℹ️ Panduan</button>
+      <button id="btn-leaderboard" class="hud-btn btn-gold">🏆 Peringkat</button>
+      <button id="btn-players" class="hud-btn btn-light">👥 Pemain</button>
+      <button id="btn-sound" class="hud-btn btn-icon" title="Suara">🔊</button>
+    </div>
+  </header>
+
+  <!-- Bar Status Pemain -->
+  <div id="player-hud" class="player-hud hidden"></div>
+
+  <!-- Bottom HUD Controls -->
+  <footer class="bottom-bar">
+    <div id="status-toast" class="status-toast">
+      Ketuk dadu 3D atau tombol untuk melempar.
+    </div>
+    <div class="action-buttons">
+      <button id="btn-roll" class="btn-primary">🎲 Lempar dadu: Siswa 1</button>
+      <button id="btn-reset-cam" class="btn-secondary">🎥 Reset kamera</button>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: Setup Permainan -->
+  <div id="setup-modal" class="modal-overlay">
+    <div class="modal-card setup-card">
+      <div class="islamic-ornament">✦ ☪ ✦</div>
+      <h1 class="setup-title">Ular Tangga Islami — Petualangan Kuis PAI</h1>
+      <p class="setup-desc">
+        Seret untuk memutar papan 3D, gulir untuk zoom. Jawab kuis PAI Kelas XI Semester 1 dengan benar untuk melangkah, kumpulkan <b>Perisai Istighfar 🛡️</b>, dan raih <b>Petak Berkah 🤲</b>!
+      </p>
+
+      <div class="section-label">Pilih Mode Pemain:</div>
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="bot">🤖 Lawan Bot</button>
+        <button class="mode-tab" data-mode="2">👥 2 Siswa</button>
+        <button class="mode-tab" data-mode="3">👥 3 Siswa</button>
+        <button class="mode-tab" data-mode="4">👥 4 Siswa</button>
+      </div>
+
+      <div class="section-label">Pilih Kategori Materi PAI (Kelas XI):</div>
+      <div class="category-tabs">
+        <button class="cat-tab active" data-cat="semua">📚 Semua Materi</button>
+        <button class="cat-tab" data-cat="bab1_3">🧠 Berpikir Kritis &amp; Akhlak</button>
+        <button class="cat-tab" data-cat="bab4">🕌 Khutbah, Tabligh &amp; Dakwah</button>
+        <button class="cat-tab" data-cat="bab5">📜 Ulama Nusantara</button>
+      </div>
+
+      <div id="player-inputs" class="player-inputs"></div>
+
+      <button id="btn-start-game" class="btn-start">✨ Mulai Petualangan 3D</button>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Kuis PAI + Bantuan 50:50 -->
+  <div id="quiz-modal" class="modal-overlay hidden">
+    <div class="modal-card quiz-card">
+      <div class="quiz-header">
+        <span id="quiz-turn-badge" class="quiz-badge">🎲 Dadu: 3 · Giliran Siswa 1</span>
+        <div class="quiz-header-right">
+          <button id="btn-hint-5050" class="hint-btn" title="Hapus 2 jawaban salah">💡 50:50 (2)</button>
+          <span id="quiz-timer" class="timer-pill">20d</span>
+        </div>
+      </div>
+      <div class="timer-track">
+        <div id="timer-bar" class="timer-bar"></div>
+      </div>
+
+      <div id="quiz-question" class="quiz-question-box">
+        Memuat pertanyaan...
+      </div>
+
+      <div id="quiz-options" class="quiz-options-grid"></div>
+
+      <div id="quiz-feedback" class="quiz-feedback hidden"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Peringkat & Analisis Python -->
+  <div id="leaderboard-modal" class="modal-overlay hidden">
+    <div class="modal-card lb-card">
+      <div class="lb-header">
+        <h2>🏆 Peringkat &amp; Analisis Strategi</h2>
+        <button id="btn-close-lb" class="close-btn">✕</button>
+      </div>
+      <p class="lb-sub">
+        Estimasi lemparan minimum ke petak 100 (<b>Dynamic Programming</b>) dan dadu terbaik saat ini (<b>Greedy</b>) dihitung langsung oleh Python.
+      </p>
+      <div id="leaderboard-list" class="lb-list"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Panduan & Legenda Papan -->
+  <div id="guide-modal" class="modal-overlay hidden">
+    <div class="modal-card lb-card">
+      <div class="lb-header">
+        <h2>🗺️ Panduan &amp; Fitur Unggulan</h2>
+        <button id="btn-close-guide" class="close-btn">✕</button>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item"><span>🕌 / 🕋</span><div><b>Mulai &amp; Finish:</b> Capai petak 100 (Ka'bah) terlebih dahulu untuk menang.</div></div>
+        <div class="guide-item"><span>🛡️</span><div><b>Perisai Istighfar:</b> Jawab benar 2x beruntun untuk kebal dari 1x gigitan ular.</div></div>
+        <div class="guide-item"><span>🤲</span><div><b>Petak Berkah:</b> Berhadiah acak (+80 poin, Perisai, atau maju +2 petak).</div></div>
+        <div class="guide-item"><span>📖</span><div><b>Petak Hikmah:</b> Menampilkan kutipan hadis/hikmah inspiratif + bonus 50 poin.</div></div>
+        <div class="guide-item"><span>💡</span><div><b>Bantuan 50:50:</b> Setiap pemain punya 2x kesempatan menghapus 2 opsi salah.</div></div>
+        <div class="guide-item"><span>⚡</span><div><b>Bonus Dadu 6:</b> Mendapat dadu 6 &amp; menjawab benar memberi 1x giliran tambahan.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: Kemenangan -->
+  <div id="win-modal" class="modal-overlay hidden">
+    <div class="modal-card win-card">
+      <div class="win-trophy">🏆</div>
+      <h2 id="win-title">Alhamdulillah, Siswa 1 Menang!</h2>
+      <p id="win-desc">Berhasil mencapai petak 100 dengan skor tertinggi!</p>
+      <button id="btn-play-again" class="btn-start">🔄 Main Lagi</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
