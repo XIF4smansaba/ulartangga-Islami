@@ -21,6 +21,7 @@ let currentDiceValue = 1;
 let quizTimerInterval = null;
 let quizSecondsLeft = 20;
 let hintUsedThisTurn = false;
+let usedQuestionIds = [];
 
 let scene, camera, renderer, controls;
 let diceMesh, diceTargetRot = { x: 0, y: 0, z: 0 };
@@ -1195,6 +1196,7 @@ function renderSetupInputs() {
 
 function startGame() {
   stopVictoryFireworks();
+  usedQuestionIds = [];
   const inputs = document.querySelectorAll(".player-name-input");
   players = Array.from(inputs).map((inp, i) => {
     const preset = PLAYER_PRESETS[i];
@@ -1271,9 +1273,14 @@ async function handleRollDice() {
   const res = await fetch("/api/roll-dice", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ kategori: selectedCategory }),
+    body: JSON.stringify({
+      kategori: selectedCategory,
+      used_ids: usedQuestionIds,
+    }),
   });
   const data = await res.json();
+  if (data.reset_used) usedQuestionIds = [];
+  if (data.soal && data.soal.id) usedQuestionIds.push(data.soal.id);
 
   setTimeout(() => {
     isDiceRolling = false;
