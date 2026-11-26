@@ -24,11 +24,11 @@ DAFTAR_HIKMAH = [
     "\"Allah mencintai hamba yang tekun dan amanah dalam pekerjaannya.\"",
 ]
 
-# Bank Soal PAI SMA Kelas XI Semester 1 (Bab 1-3, Bab 4, dan Bab 5)
+# ==============================================================================
+# BANK SOAL PAI SMA KELAS XI SEMESTER 1 (45 SOAL BERVARIASI)
+# ==============================================================================
 BANK_SOAL = [
-    # ==========================================================================
-    # KATEGORI 1: BAB 1-3 (Berpikir Kritis, Syu'abul Iman, & Akhlak)
-    # ==========================================================================
+    # --- KATEGORI 1: BAB 1-3 (Berpikir Kritis, Syu'abul Iman, & Akhlak) ---
     {
         "id": 1,
         "kategori": "bab1_3",
@@ -61,21 +61,84 @@ BANK_SOAL = [
     {
         "id": 4,
         "kategori": "bab1_3",
+        "pertanyaan": "Hukum bacaan Mad Silah dalam ilmu tajwid dibagi menjadi dua macam, yaitu...",
+        "opsi": [
+            "Mad Silah Qasirah dan Mad Silah Tawilah",
+            "Mad Silah Wajib dan Mad Silah Jaiz",
+            "Mad Silah Mutasil dan Munfasil",
+            "Mad Silah Kilmi dan Harfi",
+        ],
+        "jawaban": 0,
+        "penjelasan": "Mad Silah terbagi dua: Mad Silah Qasirah (pendek, 2 harakat) dan Mad Silah Tawilah (panjang, 4–5 harakat).",
+    },
+    {
+        "id": 5,
+        "kategori": "bab1_3",
+        "pertanyaan": "Penerapan sikap berpikir kritis yang tepat di era digital saat menerima berita adalah...",
+        "opsi": [
+            "Langsung membagikan agar menjadi yang pertama",
+            "Memverifikasi kebenaran informasi sebelum menyebarkannya",
+            "Mempercayai semua unggahan media sosial",
+            "Mengikuti pendapat terbanyak tanpa memeriksa fakta",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Berpikir kritis diwujudkan dengan memverifikasi informasi (tabayyun) sebelum menyebarkannya agar terhindar dari hoaks.",
+    },
+    {
+        "id": 6,
+        "kategori": "bab1_3",
         "pertanyaan": "Memenuhi janji, mensyukuri nikmat, menjaga lisan, dan menutup aib orang lain merupakan bagian dari...",
         "opsi": ["Syu'abul Iman", "Nifak", "Riya", "Bid'ah"],
         "jawaban": 0,
         "penjelasan": "Menepati janji, bersyukur, menjaga lisan, dan menutup aib termasuk cabang-cabang keimanan (Syu'abul Iman).",
     },
     {
-        "id": 5,
+        "id": 7,
+        "kategori": "bab1_3",
+        "pertanyaan": "Wujud syukur kepada Allah Swt. dengan lisan dilakukan dengan cara...",
+        "opsi": ["Bekerja keras", "Mengucapkan Alhamdulillah", "Membantu sesama", "Bersedekah"],
+        "jawaban": 1,
+        "penjelasan": "Syukur dengan lisan diwujudkan dengan memuji Allah Swt. melalui ucapan Alhamdulillah.",
+    },
+    {
+        "id": 8,
+        "kategori": "bab1_3",
+        "pertanyaan": "Orang yang tidak mau mensyukuri nikmat yang telah diberikan Allah Swt. disebut...",
+        "opsi": ["Muttaqin", "Kufur nikmat", "Siddiq", "Qanaah"],
+        "jawaban": 1,
+        "penjelasan": "Kufur nikmat adalah sikap mengingkari atau tidak mensyukuri karunia Allah Swt.",
+    },
+    {
+        "id": 9,
+        "kategori": "bab1_3",
+        "pertanyaan": "Rasulullah saw. bersabda: 'Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau...'",
+        "opsi": ["Berdebat", "Diam", "Berteriak", "Mengkritik"],
+        "jawaban": 1,
+        "penjelasan": "Menjaga lisan berarti hanya mengucapkan perkataan yang baik, atau memilih diam jika tidak bermanfaat.",
+    },
+    {
+        "id": 10,
         "kategori": "bab1_3",
         "pertanyaan": "Membicarakan keburukan atau aib orang lain di belakangnya disebut...",
-        "opsi": ["Amanah", "Ghibah", "Tabligh", "Qanaah"],
+        "opsi": ["Amanah", "Ghibah", "Tabligh", "Ikhlas"],
         "jawaban": 1,
         "penjelasan": "Ghibah adalah membicarakan keburukan orang lain di belakangnya dan termasuk perbuatan tercela.",
     },
     {
-        "id": 6,
+        "id": 11,
+        "kategori": "bab1_3",
+        "pertanyaan": "Salah satu manfaat utama dari sikap menutup aib orang lain adalah...",
+        "opsi": [
+            "Menjaga kehormatan sesama muslim",
+            "Memperbesar konflik sosial",
+            "Menghilangkan rasa percaya",
+            "Menimbulkan kebencian",
+        ],
+        "jawaban": 0,
+        "penjelasan": "Menutup aib orang lain menjaga kehormatan sesama muslim dan mempererat persaudaraan.",
+    },
+    {
+        "id": 12,
         "kategori": "bab1_3",
         "pertanyaan": "Perundungan (bullying) yang dilakukan melalui media sosial atau perangkat digital disebut...",
         "opsi": ["Browsing", "Networking", "Cyberbullying", "Uploading"],
@@ -83,7 +146,20 @@ BANK_SOAL = [
         "penjelasan": "Cyberbullying adalah bentuk perundungan yang dilakukan lewat media sosial atau platform digital.",
     },
     {
-        "id": 7,
+        "id": 13,
+        "kategori": "bab1_3",
+        "pertanyaan": "Sikap yang paling tepat ketika melihat teman sedang dirundung (di-bully) di sekolah adalah...",
+        "opsi": [
+            "Merekam lalu menyebarkannya",
+            "Ikut menertawakan bersama pelaku",
+            "Menolong korban dan melaporkan kepada guru",
+            "Membiarkannya karena bukan urusan sendiri",
+        ],
+        "jawaban": 2,
+        "penjelasan": "Menolong korban dan melaporkannya kepada guru adalah wujud kepedulian serta pencegahan kemungkaran.",
+    },
+    {
+        "id": 14,
         "kategori": "bab1_3",
         "pertanyaan": "Menurut hadis Rasulullah saw., orang yang kuat sebenarnya adalah orang yang...",
         "opsi": [
@@ -96,27 +172,54 @@ BANK_SOAL = [
         "penjelasan": "Rasulullah saw. bersabda bahwa orang kuat bukanlah yang menang berkelahi, melainkan yang mampu menahan amarah.",
     },
     {
-        "id": 8,
+        "id": 15,
         "kategori": "bab1_3",
         "pertanyaan": "Hukum perjudian (maisir) dalam ajaran Islam adalah...",
         "opsi": ["Mubah", "Makruh", "Sunah", "Haram"],
         "jawaban": 3,
-        "penjelasan": "Perjudian (maisir) hukumnya haram karena merusak moral, ekonomi, dan keharmonisan keluarga.",
+        "penjelasan": "Perjudian (maisir) hukumnya haram karena merusak moral, ekonomi, dan menimbulkan konflik keluarga.",
     },
 
-    # ==========================================================================
-    # KATEGORI 2: BAB 4 (Khutbah, Tabligh, & Dakwah)
-    # ==========================================================================
+    # --- KATEGORI 2: BAB 4 (Khutbah, Tabligh, & Dakwah) ---
     {
-        "id": 9,
+        "id": 16,
         "kategori": "bab4",
-        "pertanyaan": "Dalil Al-Qur'an yang memerintahkan untuk segera mengingat Allah dan meninggalkan jual beli saat seruan salat Jumat dikumandangkan adalah...",
+        "pertanyaan": "Dalil Al-Qur'an yang memerintahkan segera mengingat Allah dan meninggalkan jual beli saat seruan salat Jumat dikumandangkan adalah...",
         "opsi": ["Q.S. Al-Jum'ah: 9", "Q.S. An-Nisa: 115", "Q.S. Al-Ahzab: 39", "Q.S. An-Nahl: 125"],
         "jawaban": 0,
         "penjelasan": "Q.S. Al-Jum'ah/62: 9 memerintahkan orang beriman segera melaksanakan salat Jumat dan meninggalkan jual beli.",
     },
     {
-        "id": 10,
+        "id": 17,
+        "kategori": "bab4",
+        "pertanyaan": "Berdasarkan HR. Abu Dawud, salat Jumat wajib berjamaah bagi setiap muslim, KECUALI empat golongan, yaitu...",
+        "opsi": [
+            "Musafir, pedagang, petani, dan pelajar",
+            "Hamba sahaya, perempuan, anak-anak, dan orang sakit",
+            "Laki-laki dewasa, musafir, orang kaya, dan lansia",
+            "Anak-anak, orang miskin, musafir, dan pekerja",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Dalam HR. Abu Dawud disebutkan 4 golongan yang dikecualikan: hamba sahaya, perempuan, anak-anak, dan orang sakit.",
+    },
+    {
+        "id": 18,
+        "kategori": "bab4",
+        "pertanyaan": "Khutbah yang dilaksanakan karena adanya fenomena alam berupa gerhana matahari disebut khutbah salat...",
+        "opsi": ["Khusuf", "Kusuf", "Istisqa'", "'Idain"],
+        "jawaban": 1,
+        "penjelasan": "Salat Kusuf adalah salat gerhana matahari, sedangkan Khusuf gerhana bulan dan Istisqa' minta hujan.",
+    },
+    {
+        "id": 19,
+        "kategori": "bab4",
+        "pertanyaan": "Khutbah yang dilaksanakan pada dua hari raya umat Islam (Idul Fitri dan Idul Adha) disebut...",
+        "opsi": ["Khutbah Jumat", "Khutbah 'Idain", "Khutbah Istisqa'", "Khutbah Nikah"],
+        "jawaban": 1,
+        "penjelasan": "Khutbah 'Idain berarti khutbah pada dua hari raya, yakni Idul Fitri dan Idul Adha.",
+    },
+    {
+        "id": 20,
         "kategori": "bab4",
         "pertanyaan": "Manakah di bawah ini yang BUKAN termasuk rukun khutbah?",
         "opsi": [
@@ -129,7 +232,33 @@ BANK_SOAL = [
         "penjelasan": "Membaca Q.S. Al-Ikhlas saat duduk di antara dua khutbah termasuk sunnah khutbah, bukan rukun khutbah.",
     },
     {
-        "id": 11,
+        "id": 21,
+        "kategori": "bab4",
+        "pertanyaan": "Berikut ini yang termasuk syarat materi khutbah yang baik adalah...",
+        "opsi": [
+            "Mengandung unsur SARA agar menarik perhatian",
+            "Bersumber pada Al-Qur'an dan hadis serta mudah dipahami jamaah",
+            "Disampaikan sepanjang mungkin tanpa memperhatikan waktu",
+            "Menggunakan bahasa asing yang sulit dimengerti",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Materi khutbah harus bersumber dari Al-Qur'an dan hadis, mengajak takwa, bahasa mudah dipahami, dan tidak mengandung SARA.",
+    },
+    {
+        "id": 22,
+        "kategori": "bab4",
+        "pertanyaan": "Salah satu sunnah khutbah Jumat terkait durasi pelaksanaan adalah...",
+        "opsi": [
+            "Memperpanjang khutbah dan memperpendek salat Jumat",
+            "Memperpendek khutbah dan memperpanjang salat Jumatnya",
+            "Menyampaikan khutbah sambil duduk sepanjang waktu",
+            "Tidak perlu memberi salam di awal khutbah",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Khatib disunnahkan memperpendek khutbahnya dan sebaliknya memperpanjang salat Jumatnya.",
+    },
+    {
+        "id": 23,
         "kategori": "bab4",
         "pertanyaan": "Secara bahasa, kata 'Tabligh' berasal dari bahasa Arab (بَلَّغَ - يُبَلِّغُ - تَبْلِيْغًا) yang artinya...",
         "opsi": ["Memanggil", "Menyampaikan", "Berpidato", "Berdiskusi"],
@@ -137,7 +266,20 @@ BANK_SOAL = [
         "penjelasan": "Tabligh secara bahasa berarti menyampaikan pesan ajaran Islam kepada umat.",
     },
     {
-        "id": 12,
+        "id": 24,
+        "kategori": "bab4",
+        "pertanyaan": "Hadis Rasulullah saw. yang berbunyi 'Ballighu 'anni walau ayah' (HR. Bukhari) berisi perintah untuk...",
+        "opsi": [
+            "Menyampaikan ajaran Islam dariku walaupun hanya satu ayat",
+            "Mendirikan salat Jumat secara berjamaah",
+            "Meninggalkan jual beli saat azan berkumandang",
+            "Menuntut ilmu hingga ke negeri jauh",
+        ],
+        "jawaban": 0,
+        "penjelasan": "HR. Bukhari memerintahkan umat Islam untuk menyampaikan ajaran Rasulullah saw. walau hanya satu ayat.",
+    },
+    {
+        "id": 25,
         "kategori": "bab4",
         "pertanyaan": "Salah satu perbedaan mendasar antara khutbah dengan tabligh/dakwah adalah...",
         "opsi": [
@@ -150,7 +292,7 @@ BANK_SOAL = [
         "penjelasan": "Khutbah terikat syarat & rukun tertentu serta dilakukan laki-laki di atas mimbar, sedangkan tabligh/dakwah tidak terikat rukun.",
     },
     {
-        "id": 13,
+        "id": 26,
         "kategori": "bab4",
         "pertanyaan": "Berdakwah dengan menggunakan media tulisan seperti buku, artikel, karya tulis, dan konten media sosial disebut...",
         "opsi": ["Dakwah bil lisan", "Dakwah bil kitabah", "Dakwah bil hal", "Dakwah bil qalbi"],
@@ -158,7 +300,15 @@ BANK_SOAL = [
         "penjelasan": "Dakwah bil kitabah adalah dakwah melalui tulisan, sedangkan bil lisan dengan ceramah dan bil hal dengan perbuatan.",
     },
     {
-        "id": 14,
+        "id": 27,
+        "kategori": "bab4",
+        "pertanyaan": "Berdakwah melalui perbuatan nyata dan keteladanan langsung dalam kehidupan sehari-hari disebut...",
+        "opsi": ["Dakwah bil lisan", "Dakwah bil kitabah", "Dakwah bil hal", "Dakwah bil hikmah"],
+        "jawaban": 2,
+        "penjelasan": "Dakwah bil hal adalah dakwah dengan perbuatan nyata yang menjadi teladan bagi masyarakat.",
+    },
+    {
+        "id": 28,
         "kategori": "bab4",
         "pertanyaan": "Dalam Q.S. An-Nahl ayat 125, metode dakwah dengan pengajaran yang baik, damai, santun, dan menyenangkan disebut...",
         "opsi": ["Al-Hikmah", "Mau'idhah Hasanah", "Al-Mujadalah", "Uswatun Hasanah"],
@@ -166,7 +316,7 @@ BANK_SOAL = [
         "penjelasan": "Mau'idhah hasanah berarti pengajaran yang baik, damai, santun, dan menenteramkan hati.",
     },
     {
-        "id": 15,
+        "id": 29,
         "kategori": "bab4",
         "pertanyaan": "Metode dakwah dengan cara dialog, diskusi, atau debat yang beradab dan menghargai pendapat orang lain disebut...",
         "opsi": ["Al-Mujadalah", "Al-Hikmah", "Tawasuth", "Khutbah 'Idain"],
@@ -174,19 +324,17 @@ BANK_SOAL = [
         "penjelasan": "Al-Mujadalah adalah dakwah melalui dialog atau diskusi dengan cara yang baik dan beradab.",
     },
     {
-        "id": 16,
+        "id": 30,
         "kategori": "bab4",
-        "pertanyaan": "Khutbah yang dilakukan karena adanya fenomena alam berupa gerhana matahari disebut khutbah salat...",
-        "opsi": ["Khusuf", "Kusuf", "Istisqa'", "'Idain"],
+        "pertanyaan": "Menurut HR. Muslim dari Abu Sa'id Al-Khudri, jika melihat kemungkaran dan tidak mampu mengubah dengan tangan maupun lisan, maka ubahlah dengan...",
+        "opsi": ["Kekerasan", "Hatinya (dan itulah selemah-lemahnya iman)", "Diam tanpa peduli", "Menghasut orang lain"],
         "jawaban": 1,
-        "penjelasan": "Salat Kusuf adalah salat gerhana matahari, sedangkan Khusuf gerhana bulan dan Istisqa' minta hujan.",
+        "penjelasan": "Urutan mengubah kemungkaran menurut HR. Muslim: dengan tangan (kekuasaan), lisan (nasihat), lalu hati (selemah-lemahnya iman).",
     },
 
-    # ==========================================================================
-    # KATEGORI 3: BAB 5 (Peran Tokoh Ulama Nusantara Sebelum Abad ke-19)
-    # ==========================================================================
+    # --- KATEGORI 3: BAB 5 (Peran Tokoh Ulama Nusantara Sebelum Abad ke-19) ---
     {
-        "id": 17,
+        "id": 31,
         "kategori": "bab5",
         "pertanyaan": "Teori yang menyatakan bahwa Islam masuk ke Nusantara melalui para pedagang dari India sekitar abad ke-13 M adalah...",
         "opsi": ["Teori Arab (Makkah)", "Teori Persia", "Teori Gujarat", "Teori Tiongkok"],
@@ -194,7 +342,7 @@ BANK_SOAL = [
         "penjelasan": "Teori Gujarat berpendapat bahwa Islam masuk ke Nusantara lewat pedagang Gujarat (India) sekitar abad ke-13 M.",
     },
     {
-        "id": 18,
+        "id": 32,
         "kategori": "bab5",
         "pertanyaan": "Menurut Teori Arab (Makkah), Islam dibawa langsung oleh para pedagang Arab ke Nusantara sejak abad ke-...",
         "opsi": ["Abad ke-7 M", "Abad ke-11 M", "Abad ke-13 M", "Abad ke-15 M"],
@@ -202,7 +350,59 @@ BANK_SOAL = [
         "penjelasan": "Teori Arab menyatakan Islam sudah masuk sejak abad ke-7 M melalui jalur perdagangan internasional.",
     },
     {
-        "id": 19,
+        "id": 33,
+        "kategori": "bab5",
+        "pertanyaan": "Teori Persia berpendapat bahwa Islam berkembang di Nusantara melalui pengaruh...",
+        "opsi": [
+            "Penaklukan militer dari Timur Tengah",
+            "Ulama dan pedagang Persia yang datang ke Nusantara",
+            "Pelaut Eropa yang singgah di Malaka",
+            "Ekspedisi kerajaan Tiongkok",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Teori Persia menyatakan Islam berkembang melalui peran ulama dan pedagang asal Persia.",
+    },
+    {
+        "id": 34,
+        "kategori": "bab5",
+        "pertanyaan": "Meskipun terdapat perbedaan teori masuknya Islam ke Indonesia, semua teori sepakat bahwa Islam berkembang melalui...",
+        "opsi": [
+            "Peperangan dan penjajahan",
+            "Pemaksaan terhadap rakyat",
+            "Jalan damai tanpa pemaksaan",
+            "Penghapusan seluruh tradisi lokal",
+        ],
+        "jawaban": 2,
+        "penjelasan": "Semua teori sejarah menunjukkan bahwa penyebaran Islam di Nusantara berlangsung damai tanpa pemaksaan.",
+    },
+    {
+        "id": 35,
+        "kategori": "bab5",
+        "pertanyaan": "Sebagai pendidik, lembaga apa saja yang didirikan para ulama Nusantara untuk melahirkan generasi berilmu dan berakhlak?",
+        "opsi": [
+            "Benteng dan pelabuhan dagang",
+            "Surau, pesantren, masjid, dan pusat pengajian",
+            "Istana dan gedung pemerintahan",
+            "Pasar tradisional dan balai desa",
+        ],
+        "jawaban": 1,
+        "penjelasan": "Para ulama mendirikan surau, pesantren, masjid, dan pusat-pusat pengajian sebagai pusat pendidikan Islam.",
+    },
+    {
+        "id": 36,
+        "kategori": "bab5",
+        "pertanyaan": "Peran ulama Nusantara sebagai pemimpin masyarakat terlihat dari kedudukan mereka sebagai...",
+        "opsi": [
+            "Penasihat kerajaan dan penyelesai persoalan sosial",
+            "Pengumpul pajak kerajaan",
+            "Panglima perang kolonial",
+            "Pedagang rempah tunggal",
+        ],
+        "jawaban": 0,
+        "penjelasan": "Banyak ulama berperan sebagai penasihat kerajaan, pemimpin masyarakat, dan penyelesai persoalan sosial.",
+    },
+    {
+        "id": 37,
         "kategori": "bab5",
         "pertanyaan": "Tokoh Wali Songo yang dikenal sebagai pelopor dakwah Islam di Jawa melalui pendidikan, pelayanan sosial, dan perdagangan adalah...",
         "opsi": ["Sunan Bonang", "Sunan Gresik (Maulana Malik Ibrahim)", "Sunan Gunung Jati", "Sunan Kudus"],
@@ -210,7 +410,7 @@ BANK_SOAL = [
         "penjelasan": "Sunan Gresik (Maulana Malik Ibrahim) adalah pelopor dakwah Islam di Pulau Jawa.",
     },
     {
-        "id": 20,
+        "id": 38,
         "kategori": "bab5",
         "pertanyaan": "Ulama Nusantara yang mendirikan Pesantren Ampel Denta sebagai pusat pendidikan Islam dan melahirkan banyak ulama besar adalah...",
         "opsi": ["Sunan Ampel", "Sunan Kalijaga", "Sunan Muria", "Sunan Drajat"],
@@ -218,7 +418,7 @@ BANK_SOAL = [
         "penjelasan": "Sunan Ampel mendirikan Pesantren Ampel Denta yang menjadi pusat kaderisasi ulama di Jawa.",
     },
     {
-        "id": 21,
+        "id": 39,
         "kategori": "bab5",
         "pertanyaan": "Sunan Bonang terkenal mengembangkan strategi dakwah Islam melalui media seni berupa...",
         "opsi": ["Wayang kulit dan seni ukir", "Gamelan dan tembang Islami", "Pencak silat", "Kaligrafi masjid"],
@@ -226,7 +426,7 @@ BANK_SOAL = [
         "penjelasan": "Sunan Bonang berdakwah menggunakan seni gamelan dan tembang yang sarat nilai-nilai Islam.",
     },
     {
-        "id": 22,
+        "id": 40,
         "kategori": "bab5",
         "pertanyaan": "Tokoh Wali Songo yang menggunakan pendekatan budaya seperti wayang, seni ukir, dan tradisi masyarakat agar Islam mudah diterima adalah...",
         "opsi": ["Sunan Ampel", "Sunan Gresik", "Sunan Kalijaga", "Sunan Gunung Jati"],
@@ -234,7 +434,15 @@ BANK_SOAL = [
         "penjelasan": "Sunan Kalijaga menggunakan wayang, seni ukir, dan budaya lokal sebagai media dakwah yang damai.",
     },
     {
-        "id": 23,
+        "id": 41,
+        "kategori": "bab5",
+        "pertanyaan": "Tokoh Wali Songo yang dikenal luas mengembangkan sikap toleransi dan menghargai budaya masyarakat setempat tanpa mengurangi ajaran Islam adalah...",
+        "opsi": ["Sunan Kudus", "Sunan Gresik", "Sunan Bonang", "Sunan Ampel"],
+        "jawaban": 0,
+        "penjelasan": "Sunan Kudus terkenal mengedepankan toleransi tinggi dan menghormati budaya lokal masyarakat setempat.",
+    },
+    {
+        "id": 42,
         "kategori": "bab5",
         "pertanyaan": "Tokoh ulama yang berperan besar dalam penyebaran Islam di wilayah Cirebon dan Banten adalah...",
         "opsi": ["Sunan Kudus", "Sunan Gunung Jati", "Sunan Bonang", "Sunan Gresik"],
@@ -242,7 +450,28 @@ BANK_SOAL = [
         "penjelasan": "Sunan Gunung Jati menyebarkan Islam secara luas di wilayah Cirebon dan Banten.",
     },
     {
-        "id": 24,
+        "id": 43,
+        "kategori": "bab5",
+        "pertanyaan": "Ayat Al-Qur'an yang menyatakan bahwa Allah akan mengangkat derajat orang-orang yang beriman dan berilmu beberapa derajat adalah...",
+        "opsi": ["Q.S. Al-Mujadilah: 11", "Q.S. Al-Jum'ah: 9", "Q.S. Ali 'Imran: 104", "Q.S. An-Nisa: 115"],
+        "jawaban": 0,
+        "penjelasan": "Q.S. Al-Mujadilah ayat 11 menegaskan keutamaan orang beriman dan berilmu pengetahuan.",
+    },
+    {
+        "id": 44,
+        "kategori": "bab5",
+        "pertanyaan": "Sebagai pembaru peradaban di Nusantara, para ulama memperkenalkan nilai-nilai berikut, KECUALI...",
+        "opsi": [
+            "Pendidikan Islam dan sistem hukum Islam",
+            "Pengembangan ilmu pengetahuan",
+            "Nilai keadilan dan semangat persaudaraan",
+            "Sistem kasta yang membedakan derajat manusia",
+        ],
+        "jawaban": 3,
+        "penjelasan": "Islam menghapus sistem kasta dan memperkenalkan keadilan, persaudaraan, pendidikan, serta ilmu pengetahuan.",
+    },
+    {
+        "id": 45,
         "kategori": "bab5",
         "pertanyaan": "Mengapa penyebaran Islam oleh para ulama di Nusantara dapat diterima dengan baik oleh masyarakat?",
         "opsi": [
@@ -364,6 +593,7 @@ def get_board_data():
 def roll_dice():
     data = request.get_json(silent=True) or {}
     kategori = data.get("kategori", "semua")
+    used_ids = set(data.get("used_ids", []))
 
     if kategori == "semua":
         kandidat = BANK_SOAL
@@ -372,6 +602,14 @@ def roll_dice():
         if not kandidat:
             kandidat = BANK_SOAL
 
+    # Filter soal agar tidak mengulang soal yang sudah keluar
+    belum_dipakai = [s for s in kandidat if s["id"] not in used_ids]
+    reset_used = False
+    if not belum_dipakai:
+        # Jika semua soal di kategori ini sudah keluar, baru reset acakan
+        belum_dipakai = kandidat
+        reset_used = True
+
     nama_kategori = {
         "bab1_3": "Berpikir Kritis & Akhlak",
         "bab4": "Khutbah, Tabligh & Dakwah",
@@ -379,10 +617,11 @@ def roll_dice():
     }
 
     dadu = random.randint(1, 6)
-    soal = random.choice(kandidat)
+    soal = random.choice(belum_dipakai)
     return jsonify(
         {
             "dadu": dadu,
+            "reset_used": reset_used,
             "soal": {
                 "id": soal["id"],
                 "kategori": nama_kategori.get(soal["kategori"], "PAI"),
